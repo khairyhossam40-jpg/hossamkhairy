@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#3d0000">
+<title>Hossam Khairy | Wedding Photographer</title>
+<meta name="description" content="Hossam Khairy Wedding Photography — Wedding packages and bookings.">
+<style>
+:root{--wine:#3d0000;--deep:#260000;--ivory:#f3ece4;--muted:#cdbfb4;--gold:#c7a77a;--line:rgba(243,236,228,.23)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 50% 0%,#520909 0%,var(--wine) 48%,var(--deep) 100%);color:var(--ivory);font-family:Tahoma,Arial,sans-serif;min-height:100vh}
+button{font:inherit}a{color:inherit;text-decoration:none}
+.topbar{height:70px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 max(22px,calc((100% - 1080px)/2));background:rgba(32,0,0,.45)}
+.brand{display:flex;align-items:center;gap:12px;font:11px Georgia,serif;letter-spacing:.18em;direction:ltr;text-align:left}
+.brand img{width:46px;height:46px;object-fit:cover;border-radius:50%;border:1px solid var(--line)}
+.lang{background:transparent;color:var(--ivory);border:1px solid var(--gold);padding:9px 13px;cursor:pointer;font-size:12px}
+main{width:min(100% - 32px,1000px);margin:0 auto}
+.page{display:none;min-height:calc(100vh - 145px);padding:44px 0 35px;animation:fade .35s ease}
+.page.active{display:flex;flex-direction:column;justify-content:center}
+@keyframes fade{from{opacity:.3;transform:translateY(8px)}to{opacity:1;transform:none}}
+.intro{text-align:center;align-items:center;position:relative}\n.intro:before{content:"";position:absolute;z-index:0;top:50%;left:50%;width:220px;height:220px;transform:translate(-50%,-50%);background:url("assets/logo.png") center/contain no-repeat;opacity:.10;pointer-events:none}\n.intro>*{position:relative}
+.logo-large{width:min(240px,58vw);height:min(240px,58vw);object-fit:cover;border-radius:50%;border:1px solid var(--line);box-shadow:0 15px 55px #16000088}
+.kicker{font:11px Georgia,serif;letter-spacing:.25em;color:var(--gold);text-transform:uppercase;margin:25px 0 10px;direction:ltr}
+h1,h2{font-family:Georgia,'Times New Roman',serif;font-weight:400}
+h1{font-size:clamp(38px,6vw,66px);margin:8px 0}
+h2{font-size:clamp(30px,5vw,48px);margin:8px 0 15px}
+.intro .bio{max-width:650px;color:var(--muted);font-size:15px;line-height:2;margin:10px auto}
+.en{font:13px/1.8 Georgia,serif;direction:ltr;color:#d8c9bc}
+.intro-contacts{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:20px}\n.social-link{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border:0;border-radius:50%;padding:6px;background:transparent;transition:transform .2s}\n.social-link:hover{transform:scale(1.12)}\n.social-link svg{width:28px;height:28px;fill:none;stroke:none}\n.social-link svg rect,.social-link svg circle{fill:none}\n.social-link svg .filled{fill:currentColor;stroke:none}\n.cta{display:inline-flex;align-items:center;justify-content:center;margin-top:20px;padding:14px 25px;border:1px solid var(--gold);color:var(--ivory);background:transparent;letter-spacing:.08em;cursor:pointer}
+.cta:hover,.navbtn:hover{background:var(--gold);color:var(--deep)}
+.package-page{align-items:center;text-align:center}.package-page:not(#page-7):not(#page-8){position:relative;isolation:isolate;overflow:hidden}.package-page:not(#page-7):not(#page-8)::before{content:"";position:absolute;inset:0;z-index:-1;background:url("assets/logo.png") center center/cover no-repeat;opacity:.42;pointer-events:none}.package-page:not(#page-7):not(#page-8) .package-card{background:rgba(61,0,0,.78);backdrop-filter:blur(2px)}.package-page:not(#page-7):not(#page-8) .package-card:before{display:none}
+.package-card{width:min(690px,100%);border:1px solid var(--gold);padding:clamp(24px,5vw,48px);background:linear-gradient(145deg,#ffffff08,#00000013);box-shadow:0 20px 70px #15000055;position:relative;isolation:isolate;overflow:hidden}\n.package-card:before{content:"";position:absolute;z-index:-1;top:50%;left:50%;width:190px;height:190px;transform:translate(-50%,-50%);background:url("assets/logo.png") center/contain no-repeat;opacity:.12;pointer-events:none}\n.package-card>*{position:relative}\n.package-card .features{position:relative}
+.package-number{font:11px Georgia,serif;letter-spacing:.22em;color:var(--gold);direction:ltr}
+.package-name{font-size:clamp(30px,5vw,44px);margin:15px 0 2px}
+.package-en{font:18px Georgia,serif;color:var(--muted);direction:ltr}
+.price{font-size:clamp(32px,6vw,48px);color:var(--gold);margin:18px 0 4px;font-weight:400}
+.price-en{font:14px Georgia,serif;color:var(--muted);direction:ltr}
+.features{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin:25px auto 8px;max-width:560px;text-align:left}
+.feature-column{min-width:0}
+.feature-heading{font:12px Georgia,serif;letter-spacing:.12em;color:var(--gold);text-align:center;padding:0 0 10px;border-bottom:1px solid var(--gold)}
+.feature-list{list-style:none;padding:0;margin:0}
+.feature-list li{padding:11px 4px;border-bottom:1px solid var(--line);font-size:14px;line-height:1.6;min-height:44px}
+.feature-list .ar{direction:rtl;text-align:right;color:var(--ivory)}
+.feature-list .en{direction:ltr;text-align:left;color:var(--muted);font:13px/1.6 Georgia,serif;display:block}
+.package-name{font-size:clamp(27px,4.5vw,40px);margin:15px 0 2px}
+.package-en{font:18px Georgia,serif;color:var(--muted);direction:ltr}
+.package-ar{font-size:15px;color:var(--muted);direction:rtl;margin-top:5px}
+.book{margin-top:24px}
+.controls{display:flex;align-items:center;justify-content:center;gap:14px;margin:24px 0 0}
+.navbtn{background:transparent;border:1px solid var(--gold);color:var(--ivory);padding:12px 20px;cursor:pointer;min-width:120px}
+.navbtn:disabled{opacity:.28;cursor:not-allowed}
+.counter{font:12px Georgia,serif;color:var(--muted);direction:ltr;min-width:55px}
+.dots{display:flex;gap:8px;justify-content:center;margin-top:20px}
+.dot{width:7px;height:7px;border-radius:50%;border:1px solid var(--gold);background:transparent;padding:0;cursor:pointer}
+.dot.active{background:var(--gold)}
+footer{border-top:1px solid var(--line);padding:20px;text-align:center;color:var(--muted);font:11px Georgia,serif;letter-spacing:.12em;direction:ltr}
+.music-note{font-size:11px;color:var(--muted);margin-top:14px}
+@media(max-width:600px){.topbar{height:62px;padding:0 15px}.brand{font-size:9px}.brand img{width:40px;height:40px}.page{min-height:calc(100vh - 125px);padding:30px 0}.package-card{padding:25px 18px}.features{gap:12px}.feature-list li{font-size:13px;padding:10px 2px}.feature-list .en{font-size:12px}.navbtn{min-width:105px;padding:11px 12px}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#" onclick="showPage(0);return false"><img src="assets/logo.png" alt="Hossam Khairy logo"><span>HOSSAM KHAIRY<br><small style="color:#cdbfb4;letter-spacing:.2em">WEDDING PHOTOGRAPHER</small></span></a>
+  <span class="lang" style="cursor:default">ENGLISH · العربية</span>
+</header>
+<main>
+<section class="page intro active" id="page-0">
+  <img class="logo-large" src="assets/logo.png" alt="Hossam Khairy Photographer logo">
+  <div class="kicker">WEDDING PHOTOGRAPHY · 2027</div>
+  <h1>Hossam Khairy</h1>
+  <h2 style="font-size:clamp(20px,3vw,27px);color:var(--gold)">Wedding Photographer</h2>
+  <p class="bio">I’m Hossam Khairy, a wedding photographer with 6 years of experience. I love capturing genuine emotions, meaningful details, and unforgettable moments, turning your special day into timeless memories.</p>
+  <div class="intro-contacts">
+    <a class="social-link" href="https://wa.me/201010849492" target="_blank" rel="noopener" aria-label="Open WhatsApp chat" title="WhatsApp">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="#25D366"/><path fill="#fff" d="M23.4 19.2c-.4-.2-2.2-1.1-2.5-1.2-.3-.1-.6-.2-.8.2-.2.4-1 1.2-1.2 1.4-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3-1.8-1.1-1-1.8-2.2-2-2.6-.2-.4 0-.6.2-.8l.6-.7c.2-.2.2-.4.4-.6.1-.2.1-.4 0-.6-.1-.2-.8-2-1.1-2.7-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.4-1.2 1.2-1.2 2.9s1.2 3.3 1.4 3.5c.2.2 2.4 3.7 5.8 5.1.8.3 1.4.5 1.9.7.8.2 1.5.2 2.1.1.7-.1 2.2-.9 2.5-1.7.3-.8.3-1.5.2-1.7-.1-.2-.3-.3-.7-.5z"/></svg>
+    </a>
+    <a class="social-link" href="https://www.instagram.com/Hossam-khairy-Official/" target="_blank" rel="noopener" aria-label="Open Instagram profile" title="Instagram">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="igGradient" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FFDC80"/><stop offset=".35" stop-color="#F77737"/><stop offset=".68" stop-color="#E1306C"/><stop offset="1" stop-color="#833AB4"/></linearGradient></defs><rect x="3" y="3" width="26" height="26" rx="8" stroke="url(#igGradient)" stroke-width="3"/><circle cx="16" cy="16" r="6" stroke="url(#igGradient)" stroke-width="3"/><circle cx="24" cy="8.5" r="1.8" fill="#E1306C"/></svg>
+    </a>
+  </div>
+  <button class="cta" onclick="showPage(1)">Explore Packages</button>
+  <div class="music-note" id="musicStatus">Romantic background piano music · Tap anywhere or click Play Music</div>
+</section>
+
+<div id="packagePages"></div>
+
+<section class="page package-page" id="page-7">
+  <div class="kicker">IMPORTANT INFORMATION</div>
+  <article class="package-card">
+    <div class="package-number">BOOKING POLICY</div>
+    <h2 class="package-name">Note</h2>
+    <div style="margin:26px auto 0;max-width:560px;text-align:left;line-height:1.9">
+      <h3 style="font:20px Georgia,serif;color:var(--gold);margin:0 0 12px">Booking Policy</h3>
+      <p style="font:16px/1.8 Georgia,serif;color:var(--ivory);margin:0 0 7px">A booking deposit of EGP 2,000 is required to confirm your reservation.</p>
+      <p style="direction:rtl;text-align:right;color:var(--muted);margin:0 0 22px">يلزم دفع عربون حجز بقيمة 2000 جنيه لتأكيد الحجز.</p>
+      <p style="font:16px/1.8 Georgia,serif;color:var(--ivory);margin:0 0 7px">In case of cancellation, the deposit is non-refundable.</p>
+      <p style="direction:rtl;text-align:right;color:var(--muted);margin:0">في حالة إلغاء الحجز، لا يتم استرداد العربون.</p>
+    </div>
+  </article>
+  <div class="controls"><button class="navbtn" onclick="showPage(6)">← Previous</button><span class="counter">NOTE</span><button class="navbtn" onclick="showPage(8)">Next →</button></div>
+</section>
+
+<section class="page package-page" id="page-8">
+  <div class="kicker">LET'S MAKE MEMORIES</div>
+  <article class="package-card">
+    <div class="package-number">BOOKING & CONTACT</div>
+    <h2 class="package-name">Bookings & Contact</h2>
+    <p style="color:var(--muted);line-height:2;margin:22px 0">Get in touch to book your date or ask about the wedding packages.</p>
+    <a class="cta book" target="_blank" rel="noopener" href="https://wa.me/201010849492"><span style="display:inline-flex;align-items:center;gap:10px;justify-content:center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A11.8 11.8 0 0 0 12.13 0C5.6 0 .28 5.31.28 11.85c0 2.09.55 4.13 1.6 5.93L.18 24l6.38-1.67a11.86 11.86 0 0 0 5.57 1.42h.01c6.53 0 11.85-5.32 11.85-11.85 0-3.17-1.23-6.15-3.47-8.42ZM12.14 21.7h-.01a9.85 9.85 0 0 1-5.02-1.37l-.36-.21-3.79.99 1.01-3.69-.23-.38a9.82 9.82 0 0 1-1.51-5.19c0-5.43 4.43-9.85 9.87-9.85a9.8 9.8 0 0 1 6.98 2.9 9.8 9.8 0 0 1 2.89 6.98c0 5.44-4.42 9.86-9.85 9.86Zm5.41-7.38c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.47-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.48-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.49s1.07 2.89 1.22 3.09c.15.2 2.1 3.2 5.09 4.49.71.31 1.26.5 1.69.64.71.23 1.36.2 1.87.12.57-.08 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35Z"/></svg>WhatsApp</span><br>01010849492</a>
+    <a class="cta book" target="_blank" rel="noopener" href="https://www.instagram.com/Hossam-khairy-Official/"><span style="display:inline-flex;align-items:center;gap:10px;justify-content:center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>Instagram</span><br>@Hossam-khairy-Official</a>
+  </article>
+  <div class="controls"><button class="navbtn" onclick="showPage(7)">← Previous</button><span class="counter">CONTACT</span><button class="navbtn" onclick="showPage(0)">Home</button></div>
+</section>
+</main>
+<div style="text-align:center;padding:0 16px 18px">
+  <button class="navbtn" onclick="showPage(7)">Note</button> <button class="navbtn" onclick="showPage(8)">Bookings & Contact</button>
+</div>
+<div id="musicControl" style="position:fixed;bottom:16px;left:16px;z-index:20">
+  <button class="lang" type="button" onclick="toggleMusic()" id="musicBtn">♫ Play Music</button>
+  <audio id="bgMusic" src="assets/romantic-piano.wav" loop preload="auto"></audio>
+</div>
+<footer>HOSSAM KHAIRY · WEDDING PHOTOGRAPHY · BOOKINGS 2027</footer>
+<script>
+const packages = [
+ {ar:"الباكدج الكلاسيك",en:"Classic Package",priceEn:"EGP 3,000",items:[["سيشن زفاف","Wedding Session"],["ألبوم","Wedding Album"],["برواز كبير","One Large Frame"]]},
+ {ar:"الباكدج بريميوم",en:"Premium Package",priceEn:"EGP 4,000",items:[["سيشن زفاف","Wedding Session"],["تصوير القاعة","Wedding Hall Coverage"],["ألبوم","Wedding Album"]]},
+ {ar:"الباكدج ديلوكس",en:"Deluxe Package",priceEn:"EGP 5,000",items:[["سيشن زفاف","Wedding Session"],["تصوير القاعة","Wedding Hall Coverage"],["ألبوم","Wedding Album"],["برواز كبير","One Large Frame"],["٢ برواز صغير","Two Small Frames"]]},
+ {ar:"باكدج VIP",en:"VIP Package",priceEn:"EGP 6,000",items:[["سيشن كاجوال","Casual Session"],["سيشن زفاف","Wedding Session"],["تصوير القاعة","Wedding Hall Coverage"],["ألبوم","Wedding Album"],["برواز كبير","One Large Frame"],["٢ برواز صغير","Two Small Frames"]]},
+ {ar:"باكدج VIP 2",en:"VIP Plus Package",priceEn:"EGP 7,000",items:[["سيشن كاجوال","Casual Session"],["سيشن زفاف","Wedding Session"],["تصوير القاعة","Wedding Hall Coverage"],["ألبوم","Wedding Album"],["برواز كبير","One Large Frame"],["٢ برواز صغير","Two Small Frames"],["كتب كتاب","Katb Ketab Coverage"]]},
+ {ar:"باكدج Full Day 1",en:"Full Day 1 Package",priceEn:"EGP 8,000",items:[["تجهيزات","Getting Ready Coverage"],["سيشن زفاف","Wedding Session"],["تصوير القاعة","Wedding Hall Coverage"],["سيشن كاجوال","Casual Session"],["ألبوم","Wedding Album"],["برواز كبير","One Large Frame"],["٢ برواز صغير","Two Small Frames"]]}
+];
+const root=document.getElementById('packagePages');
+packages.forEach((p,i)=>{
+ const s=document.createElement('section');s.className='page package-page';s.id='page-'+(i+1);
+ s.innerHTML=`<div class="kicker">WEDDING COLLECTION · PACKAGE 0${i+1}</div>
+ <article class="package-card"><div class="package-number">PACKAGE 0${i+1}</div>
+ <h2 class="package-name">${p.en}</h2><div class="package-ar">${p.ar}</div>
+ <div class="price">${p.priceEn}</div>
+ <div class="features"><div class="feature-column"><div class="feature-heading">ENGLISH</div><ul class="feature-list">${p.items.map(x=>`<li class="en">${x[1]}</li>`).join('')}</ul></div><div class="feature-column"><div class="feature-heading">العربي</div><ul class="feature-list">${p.items.map(x=>`<li class="ar">${x[0]}</li>`).join('')}</ul></div></div>
+ <a class="cta book" target="_blank" rel="noopener" href="https://wa.me/201010849492?text=${encodeURIComponent('Hello Hossam, I am interested in '+p.en+'.')}">Book This Package</a></article>
+ <div class="controls"><button class="navbtn" onclick="showPage(${i})">← Previous</button><span class="counter">${i+1} / ${packages.length}</span><button class="navbtn" onclick="showPage(${i+2})">Next →</button></div>
+ <div class="dots">${packages.map((_,j)=>`<button class="dot ${j===i?'active':''}" aria-label="Package ${j+1}" onclick="showPage(${j+1})"></button>`).join('')}</div>
+ </section>`;
+ root.appendChild(s);
+});
+function showPage(n){
+ const max=packages.length;
+ n=Math.max(0,Math.min(8,n));
+ document.querySelectorAll('.page').forEach(x=>x.classList.remove('active'));
+ document.getElementById('page-'+n).classList.add('active');
+ window.scrollTo({top:0,behavior:'smooth'});
+}
+function toggleLang(){return;}
+const bgAudio=document.getElementById('bgMusic');
+bgAudio.volume=0.45;
+function syncMusicUI(){
+ const btn=document.getElementById('musicBtn');
+ btn.textContent=bgAudio.paused?'♫ Play Music':'Ⅱ Pause Music';
+}
+function toggleMusic(){
+ if(bgAudio.paused){
+   bgAudio.play().then(syncMusicUI).catch(()=>{});
+ }else{
+   bgAudio.pause();
+   syncMusicUI();
+ }
+}
+window.addEventListener('load',()=>{
+ bgAudio.play().then(syncMusicUI).catch(()=>{});
+});
+['pointerdown','keydown','touchstart'].forEach(evt=>{
+ document.addEventListener(evt,function startOnInteract(){
+   if(bgAudio.paused){
+     bgAudio.play().then(syncMusicUI).catch(()=>{});
+   }
+   document.removeEventListener(evt,startOnInteract);
+ },{once:true});
+});
+</script>
+</body></html>
